@@ -1,0 +1,58 @@
+.btn-primary{
+ background-color: red;
+ height: 40px;
+ width: 70px;
+ border: none;
+ border-radius: 15px;
+ margin: 10px;
+ font-size: 20px;
+ padding: 5px;
+ font-family: 'Times New Roman', Times, serif;
+ color: black;
+ cursor: pointer;
+}
+
+.btn-secondary{
+ background-color: rgb(176, 198, 50);
+ height: 40px;
+ width: 80px;
+ border: none;
+ border-radius: 15px;
+ margin: 10px;
+ font-size: 20px;
+ padding: 5px;font-family: 'Times New Roman', Times, serif;
+ cursor: pointer;
+}
+
+.btn-tartery{
+ background-color: rgb(193, 64, 133);
+ height: 40px;
+ width: 80px;
+ border: none;
+ border-radius: 15px;
+ margin: 10px;
+ font-size: 20px;
+ padding: 5px;
+ font-family: 'Times New Roman', Times, serif;
+ cursor: pointer;
+}
+
+.sm{
+ height: 30px;
+ width: 60px;
+
+}
+.md{
+ height: 40px;
+ width: 80px;
+}
+.lg{
+ height: 50px;
+ width: 100px;
+padding: 5px;
+margin: 10px;
+border-radius: 10px;
+}
+
+
+
